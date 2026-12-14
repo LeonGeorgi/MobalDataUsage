@@ -1,0 +1,24 @@
+# Local signing configuration and Xcode state
+Config/Local.xcconfig
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+.build/
+.swiftpm/
+.DS_Store
+
+# Keep account material and network captures out of Git
+*.har
+*.har.*
+*.log
+*.cookie*
+*.mobileprovision
+*.p12
+*.pem
+*.key
+*.ipa
+*.xcarchive/
+.env*
+Private/
+Captures/
