@@ -158,31 +158,34 @@ struct UsageWidget: Widget {
 struct MobalWidgets: WidgetBundle {
     var body: some Widget {
         UsageWidget()
-        DesignWidget(design: .gauge)
-        DesignWidget(design: .fuji)
+        GaugeWidget()
+        FujiWidget()
     }
 }
 
-private struct DesignWidget: Widget {
-    let design: BalanceDesign
-
-    private var title: LocalizedStringKey { design == .gauge ? "Gauge" : "Fuji" }
-    private var details: LocalizedStringKey {
-        switch design {
-        case .gauge: return "See your remaining data on a dial that turns amber at 25%."
-        case .fuji: return "The sun sets over Mount Fuji as you use your data."
-        }
-    }
-
+private struct GaugeWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "MobalBalance." + design.rawValue, provider: Provider()) { entry in
-            DesignEntryView(entry: entry, design: design)
-        }
-        .configurationDisplayName(title)
-        .description(details)
-        .supportedFamilies([.systemSmall, .systemMedium])
-        .contentMarginsDisabled()
+        balanceConfiguration(.gauge)
+            .configurationDisplayName("Gauge")
+            .description("See your remaining data on a dial that turns amber at 25%.")
     }
+}
+
+private struct FujiWidget: Widget {
+    var body: some WidgetConfiguration {
+        balanceConfiguration(.fuji)
+            .configurationDisplayName("Fuji")
+            .description("The sun sets over Mount Fuji as you use your data.")
+    }
+}
+
+@MainActor
+private func balanceConfiguration(_ design: BalanceDesign) -> some WidgetConfiguration {
+    StaticConfiguration(kind: "MobalBalance." + design.rawValue, provider: Provider()) { entry in
+        DesignEntryView(entry: entry, design: design)
+    }
+    .supportedFamilies([.systemSmall, .systemMedium])
+    .contentMarginsDisabled()
 }
 
 private struct DesignEntryView: View {
