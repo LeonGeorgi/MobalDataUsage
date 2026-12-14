@@ -24,7 +24,6 @@ jobs:
       - name: Test the parser and refresh logic
         run: swift test --package-path UsageKit
       - name: Build the app and embedded widget
-        if: hashFiles('MobalDataUsage.xcodeproj/project.pbxproj') != ''
         run: |
           xcodebuild -project MobalDataUsage.xcodeproj -scheme MobalDataUsage \
             -configuration Debug -destination 'generic/platform=iOS Simulator' \

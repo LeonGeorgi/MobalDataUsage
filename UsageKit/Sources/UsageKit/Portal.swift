@@ -21,7 +21,9 @@ public enum Portal {
                   let renewal = date(renewalText, format: "d MMM yyyy", inUTC: false),
                   renewal > asOf,
                   let remaining = amount(after: #"REMAINING THIS PERIOD\s*"#, before: "", in: text),
-                  let used = amount(after: "", before: #"\s+used\b"#, in: text),
+                  let used = try card.select("small").first().flatMap({ item -> Double? in
+                      try amount(after: "^", before: #"\s+used$"#, in: item.text())
+                  }),
                   let total = try card.select("small").last().flatMap({ item -> Double? in
                       try amount(after: "^", before: "$", in: item.text())
                   }), total > 0, remaining <= total + 0.001, used <= total + 0.001

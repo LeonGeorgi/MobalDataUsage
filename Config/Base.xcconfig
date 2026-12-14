@@ -1,0 +1,4 @@
+// Put device-specific overrides in Config/Local.xcconfig. It is ignored by Git.
+USAGE_APP_ID = org.example.MobalDataUsage
+USAGE_GROUP = group.$(USAGE_APP_ID)
+#include? "Local.xcconfig"
