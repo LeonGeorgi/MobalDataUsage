@@ -1,7 +1,7 @@
 import Foundation
 
 public enum EmailVerification {
-    /// The portal chooses the route and signs the link. Keep its encoding intact.
+    /// Validate the verification route without rebuilding or logging the one-time URL.
     /// Only an explicit user paste may supply a link for the current sign-in window.
     public static func destination(for text: String) -> URL? {
         let raw = text.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -10,9 +10,18 @@ public enum EmailVerification {
               !raw.contains("\\"),
               let url = URL(string: raw), url.absoluteString == raw,
               Contract.isPortal(url),
-              !url.path.trimmingCharacters(in: CharacterSet(charactersIn: "/")).isEmpty
-                || url.query?.isEmpty == false || url.fragment?.isEmpty == false
+              let components = URLComponents(url: url, resolvingAgainstBaseURL: false)
         else { return nil }
+
+        let prefix = "/customers/verify-browser/"
+        let path = components.percentEncodedPath
+        guard path.hasPrefix(prefix) else { return nil }
+        let value = path.dropFirst(prefix.count)
+        guard !value.isEmpty || components.percentEncodedQuery?.isEmpty == false else { return nil }
+        for part in value.split(separator: "/", omittingEmptySubsequences: false) {
+            guard let decoded = part.removingPercentEncoding, decoded != ".", decoded != "..",
+                  !decoded.contains("\\") else { return nil }
+        }
         return url
     }
 

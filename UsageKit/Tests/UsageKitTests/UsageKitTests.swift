@@ -98,21 +98,26 @@ private let ready = """
 }
 
 @Test func keepsVerificationURLIntact() throws {
-    let address = "https://myaccount.mobal.com/verify?sample=a%2Bb%2Fc%3D&choice=1#demo"
-    let link = try #require(EmailVerification.destination(for: " \n" + address + "\r\n"))
-    #expect(link.absoluteString == address)
-    #expect(EmailVerification.destination(for: "https://myaccount.mobal.com/?check=demo") != nil)
+    let base = "https://myaccount.mobal.com/customers/verify-browser/"
+    for suffix in ["demo", "demo/a%2Bb%2Fc%3D?choice=1#demo", "?example=demo"] {
+        let address = base + suffix
+        let link = try #require(EmailVerification.destination(for: " \n" + address + "\r\n"))
+        #expect(link.absoluteString == address)
+    }
 }
 
 @Test func rejectsForeignAndAmbiguousVerificationLinks() {
+    let path = "/customers/verify-browser/demo"
+    let host = "https://myaccount.mobal.com"
     for input in [
-        "", "a message", "https://myaccount.mobal.com/",
-        "http://myaccount.mobal.com/verify", "https://myaccount.mobal.com.invalid/verify",
-        "https://myaccount.mobal.com@invalid.example/verify",
-        "https://foo:bar@myaccount.mobal.com/verify",
-        "https://myaccount.mobal.com:444/verify",
-        "https://myaccount.mobal.com/verify\nhttps://example.invalid",
-        "https://myaccount.mobal.com/verify extra", "file:///verify", "javascript:alert(1)"
+        "", "a message", host + "/", host + "/contracts/details/demo",
+        host + "/customers/verify-browser/", host + "/customers/verify-browser-extra/demo",
+        host + "/customers/verify-browser/%2e%2e/other",
+        "http://myaccount.mobal.com" + path, "https://myaccount.mobal.com.invalid" + path,
+        "https://myaccount.mobal.com@invalid.example" + path,
+        "https://foo:bar@myaccount.mobal.com" + path, host + ":444" + path,
+        host + path + "\nhttps://example.invalid", host + path + " extra",
+        "file:///verify", "javascript:alert(1)"
     ] {
         #expect(EmailVerification.destination(for: input) == nil)
     }

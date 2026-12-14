@@ -27,7 +27,7 @@ The app uses that bundle ID. The widget adds `.widget`. Under Signing & Capabili
 4. Wait until the portal shows **Remaining this period**, then tap **Use this SIM**.
 5. Add **Data Usage** from the system widget gallery.
 
-[Mobal requires the same browser for all verification steps](https://helpdesk.mobal.com/support/solutions/articles/205000040964-login-issues). If you already opened the link elsewhere, cancel the sign-in sheet, start a new sign-in and copy the newest link. Only direct HTTPS links to `myaccount.mobal.com` are accepted. Never share verification links or post them in issues.
+[Mobal requires the same browser for all verification steps](https://helpdesk.mobal.com/support/solutions/articles/205000040964-login-issues). If you already opened the link elsewhere, cancel the sign-in sheet, start a new sign-in and copy the newest link. Only direct links starting with `https://myaccount.mobal.com/customers/verify-browser/` are accepted. Never share verification links or post them in issues.
 
 The app supports one connection at a time. Use the account menu to switch SIMs or disconnect locally. Disconnecting removes the saved session and usage from the device and requests a widget reload. Your mobile plan stays active.
 
