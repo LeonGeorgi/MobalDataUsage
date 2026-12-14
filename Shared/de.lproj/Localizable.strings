@@ -51,3 +51,13 @@
 "In Mail, press and hold the link, choose Copy Link, then paste it here." = "Halte den Link in der Mail gedrückt, wähle „Link kopieren“ und füge ihn hier ein.";
 "Copy the direct HTTPS link to myaccount.mobal.com from your latest verification email." = "Kopiere den direkten HTTPS-Link zu myaccount.mobal.com aus der neuesten Bestätigungsmail.";
 "Open the copied Mobal verification link in this sign-in window." = "Den kopierten Bestätigungslink von Mobal in diesem Anmeldefenster öffnen.";
+"Gauge" = "Gauge";
+"Fuji" = "Fuji";
+"See your remaining data on a dial that turns amber at 25%." = "Zeigt dein Restvolumen auf einer Skala, die ab 25 % orange wird.";
+"The sun sets over Mount Fuji as you use your data." = "Je weniger Volumen übrig ist, desto tiefer steht die Sonne über dem Fuji.";
+"%@ left" = "%@ übrig";
+"Widget previews" = "Widget-Vorschau";
+"Small" = "Klein";
+"Medium" = "Mittel";
+"Widget size" = "Widget-Größe";
+"To add one, edit the Home Screen and look for Data Usage in the widget gallery." = "Bearbeite den Home-Bildschirm und suche in der Widget-Galerie nach „Data Usage“.";

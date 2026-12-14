@@ -6,6 +6,20 @@ An unofficial iPhone app and widgets for viewing the high-speed data left on a M
 - Add a small or medium Home Screen widget, or a circular or rectangular Lock Screen widget.
 - Pull down to refresh in the app, or use the refresh button on a Home Screen widget.
 
+## Widget designs
+
+Open **Data Usage** in the iOS widget gallery and swipe to the style and size you want. Each style is a separate widget, so you can place more than one at the same time.
+
+| Style | Sizes | Display |
+| --- | --- | --- |
+| Data balance | Small, medium, Lock Screen | The original ring. Existing widgets keep their layout. |
+| Gauge | Small, medium | A 270° dial with the remaining volume in the center. The arc turns amber at 25% remaining. |
+| Fuji | Small, medium | The sun descends as the remaining allowance falls. An empty balance shows a night sky. The time next to the refresh arrow is the reading time. |
+
+In the app, choose **Widget previews** from the account menu or use the widget icon in the sample dashboard. The slider changes both previews locally using fictional data. It has no effect on your SIM or placed widgets.
+
+[WidgetArt.xcassets](Shared/WidgetArt.xcassets) contains the SVG artwork shared by the app and extension. SwiftUI positions the sun, reflection and landscape layers using the remaining fraction. The small widget crops the same panorama as the medium widget.
+
 ## Run in Xcode
 
 Open `MobalDataUsage.xcodeproj` in Xcode 16 or newer with a Swift 6 toolchain, resolve the packages and run the **MobalDataUsage** scheme on iOS 17 or later. For a quick look, select **Preview with sample data** in the app. Preview mode uses invented values and leaves your saved connection alone.

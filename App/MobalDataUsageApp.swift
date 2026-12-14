@@ -15,6 +15,7 @@ struct Dashboard: View {
     @State private var loaded = false
     @State private var refreshing = false
     @State private var connecting = false
+    @State private var previewWidgets = false
     @State private var confirmDisconnect = false
     @State private var demo: Usage?
     @State private var removalFailed = false
@@ -62,12 +63,16 @@ struct Dashboard: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 if demo != nil {
+                    ToolbarItem(placement: .topBarLeading) {
+                        previewsButton
+                    }
                     ToolbarItem(placement: .topBarTrailing) {
                         Button("Done") { demo = nil }
                     }
                 } else if snapshot.usage != nil {
                     ToolbarItem(placement: .topBarLeading) {
                         Menu {
+                            previewsButton
                             Button { connecting = true } label: {
                                 Label("Reconnect or switch SIM", systemImage: "simcard.2")
                             }
@@ -88,6 +93,7 @@ struct Dashboard: View {
                     }
                 }
             }
+            .sheet(isPresented: $previewWidgets) { WidgetPreviews() }
             .sheet(isPresented: $connecting) {
                 PortalView { fresh in
                     snapshot = fresh
@@ -115,6 +121,12 @@ struct Dashboard: View {
             .onChange(of: phase) { _, state in
                 if state == .active && !connecting { Task { await update() } }
             }
+        }
+    }
+
+    private var previewsButton: some View {
+        Button { previewWidgets = true } label: {
+            Label("Widget previews", systemImage: "rectangle.grid.1x2")
         }
     }
 

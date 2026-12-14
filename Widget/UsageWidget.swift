@@ -142,7 +142,6 @@ private struct WidgetView: View {
     }
 }
 
-@main
 struct UsageWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "MobalBalance", provider: Provider()) { entry in
@@ -151,5 +150,65 @@ struct UsageWidget: Widget {
         .configurationDisplayName("Data balance")
         .description("Your remaining high-speed data and the time Mobal last checked it.")
         .supportedFamilies([.systemSmall, .systemMedium, .accessoryCircular, .accessoryRectangular])
+    }
+}
+
+/// Keep the original kind and families so previously placed widgets survive upgrades.
+@main
+struct MobalWidgets: WidgetBundle {
+    var body: some Widget {
+        UsageWidget()
+        DesignWidget(design: .gauge)
+        DesignWidget(design: .fuji)
+    }
+}
+
+private struct DesignWidget: Widget {
+    let design: BalanceDesign
+
+    private var title: LocalizedStringKey { design == .gauge ? "Gauge" : "Fuji" }
+    private var details: LocalizedStringKey {
+        switch design {
+        case .gauge: return "See your remaining data on a dial that turns amber at 25%."
+        case .fuji: return "The sun sets over Mount Fuji as you use your data."
+        }
+    }
+
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "MobalBalance." + design.rawValue, provider: Provider()) { entry in
+            DesignEntryView(entry: entry, design: design)
+        }
+        .configurationDisplayName(title)
+        .description(details)
+        .supportedFamilies([.systemSmall, .systemMedium])
+        .contentMarginsDisabled()
+    }
+}
+
+private struct DesignEntryView: View {
+    @Environment(\.widgetFamily) private var family
+    @Environment(\.widgetRenderingMode) private var mode
+    @Environment(\.showsWidgetContainerBackground) private var showsBackground
+    let entry: Entry
+    let design: BalanceDesign
+
+    var body: some View {
+        let wide = family == .systemMedium
+        let fullColor = mode == .fullColor && showsBackground
+        Group {
+            if let usage = entry.snapshot.usage {
+                BalanceFace(design: design, data: usage, now: entry.date,
+                            issue: entry.snapshot.issue, wide: wide, fullColor: fullColor)
+            } else {
+                Label("Open the app", systemImage: "simcard")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(fullColor ? Color.white : Color.primary)
+                    .padding()
+            }
+        }
+        .privacySensitive()
+        .containerBackground(for: .widget) {
+            WidgetArtwork(design: design, fraction: entry.snapshot.usage?.fraction ?? 0, wide: wide)
+        }
     }
 }

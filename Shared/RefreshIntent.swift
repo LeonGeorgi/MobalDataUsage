@@ -1,5 +1,6 @@
 import AppIntents
 import Foundation
+import WidgetKit
 
 struct RefreshUsage: AppIntent {
     static var title: LocalizedStringResource = "Refresh data usage"
@@ -9,6 +10,7 @@ struct RefreshUsage: AppIntent {
 
     func perform() async throws -> some IntentResult {
         _ = await UsageStore.shared.refresh(force: true)
+        WidgetCenter.shared.reloadAllTimelines()
         return .result()
     }
 }
