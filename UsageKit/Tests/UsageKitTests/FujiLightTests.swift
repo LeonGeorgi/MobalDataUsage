@@ -36,6 +36,21 @@ import Testing
     }
 }
 
+@Test func upperArcSteepensContinuouslyTowardsFullBalance() {
+    // A reversal in slope would bring back a visible step above the summit.
+    for wide in [false, true] {
+        var previous = FujiLight(fraction: 0.37, wide: wide)
+        var slope = 0.0
+        for percent in 38...100 {
+            let sun = FujiLight(fraction: Double(percent) / 100, wide: wide)
+            let nextSlope = (previous.sunY - sun.sunY) / (sun.sunX - previous.sunX)
+            #expect(nextSlope > slope)
+            slope = nextSlope
+            previous = sun
+        }
+    }
+}
+
 @Test func theSunClearsTheSmallWidgetText() {
     for point in 0...1000 {
         let light = FujiLight(fraction: Double(point) / 1000, wide: false)
@@ -54,6 +69,7 @@ import Testing
     #expect(FujiLight(fraction: -0.1, wide: false).skyTop == night.skyTop)
     #expect(FujiLight(fraction: .nan, wide: false).sunVisibility == 0)
     #expect(full.skyTop != night.skyTop)
-    #expect(FujiLight(fraction: 0.5, wide: false).sunY == 0.505)
+    #expect(full.sunX == 0.84 && full.sunY == 0.28)
+    #expect(night.sunX == 0.22 && night.sunY == 0.75)
     #expect(FujiLight(fraction: 0.13, wide: false).sunY == 0.65)
 }
