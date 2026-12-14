@@ -8,8 +8,8 @@ import Testing
         #expect(previous.stars == 0)
         for point in (0..<1000).reversed() {
             let light = FujiLight(fraction: Double(point) / 1000, wide: wide)
-            #expect(light.sunX <= previous.sunX)
-            #expect(light.sunY >= previous.sunY)
+            #expect(light.sunX < previous.sunX)
+            #expect(light.sunY > previous.sunY)
             #expect(light.sunVisibility <= previous.sunVisibility)
             #expect(light.stars >= previous.stars)
             #expect(light.sunY - previous.sunY < 0.002)
@@ -18,6 +18,21 @@ import Testing
         }
         #expect(previous.sunVisibility == 0)
         #expect(previous.stars == 1)
+    }
+}
+
+@Test func sunVelocityIsContinuousAcrossKeyframes() {
+    let step = 0.00001
+    for wide in [false, true] {
+        for fraction in [0.13, 0.37, 0.50, 0.60, 0.72] {
+            let before = FujiLight(fraction: fraction - step, wide: wide)
+            let at = FujiLight(fraction: fraction, wide: wide)
+            let after = FujiLight(fraction: fraction + step, wide: wide)
+            let incoming = ((at.sunX - before.sunX) / step, (at.sunY - before.sunY) / step)
+            let outgoing = ((after.sunX - at.sunX) / step, (after.sunY - at.sunY) / step)
+            #expect(abs(incoming.0 - outgoing.0) < 0.001)
+            #expect(abs(incoming.1 - outgoing.1) < 0.001)
+        }
     }
 }
 

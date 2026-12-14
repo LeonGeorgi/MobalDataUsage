@@ -198,8 +198,8 @@
 </g></g>
 <g transform="translate(1050 1050)"><g clip-path="url(#tile)">
 <rect width="1000" height="1000" fill="url(#sky1)"/>
-<use xlink:href="#FujiSun" x="475" y="355" filter="url(#disk1)"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land1)"/>
-<use xlink:href="#FujiReflection" x="475" y="820" opacity=".87" filter="url(#disk1)"/><use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land1)"/>
+<use xlink:href="#FujiSun" x="505" y="355" filter="url(#disk1)"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land1)"/>
+<use xlink:href="#FujiReflection" x="505" y="820" opacity=".87" filter="url(#disk1)"/><use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land1)"/>
 <use xlink:href="#name"/><use xlink:href="#refresh" x="668" y="113"/><text x="923" y="143" font-size="72" text-anchor="end">10:08</text>
 <text x="75" y="389" letter-spacing="-5" font-size="181">10 GB</text><text x="80" y="502" font-size="81" fill="#b8fad1">50% left</text>
 </g></g>
