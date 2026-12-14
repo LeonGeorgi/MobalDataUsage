@@ -8,6 +8,8 @@ An unofficial iPhone app and widgets for viewing the high-speed data left on a M
 
 ## Widget designs
 
+![Gauge and Fuji at 100%, 50%, 13% and 0% of a sample 20 GB plan](Docs/Widgets.svg)
+
 Open **Data Usage** in the iOS widget gallery and swipe to the style and size you want. Each style is a separate widget, so you can place more than one at the same time.
 
 | Style | Sizes | Display |

@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1245" height="615" viewBox="0 0 4150 2050">
+<title>Gauge and Fuji widget designs at 100%, 50%, 13% and 0% remaining</title>
+<defs>
+<g id="GaugeTrack">
+  <defs>
+    <linearGradient id="graphite" x2=".1" y2="1">
+      <stop stop-color="#595e64"/><stop offset=".54" stop-color="#43484c"/><stop offset="1" stop-color="#34383d"/>
+    </linearGradient>
+  </defs>
+  <path d="M173.317 826.683 A462 462 0 1 1 826.683 826.683" stroke="url(#graphite)" stroke-width="76" stroke-linecap="round" fill="none"/>
+
+</g>
+<g id="FujiTerrain">
+  <defs>
+    <linearGradient id="volcano" x2="0" y2="1">
+      <stop stop-color="#174665"/><stop offset=".4" stop-color="#0e496b"/>
+      <stop offset=".73" stop-color="#256f87"/><stop offset="1" stop-color="#70b6b3"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="1" y2=".25">
+      <stop stop-color="#d9eee4"/><stop offset=".61" stop-color="#fffce7"/>
+      <stop offset="1" stop-color="#c6e4e3"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#236786"/><stop offset="1" stop-color="#b0ded0"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#10435d"/><stop offset=".63" stop-color="#246581"/>
+      <stop offset="1" stop-color="#8bc5c4"/>
+    </linearGradient>
+    <linearGradient id="shore" x2="1" y2=".3">
+      <stop stop-color="#508b81"/><stop offset=".49" stop-color="#175857"/><stop offset="1" stop-color="#073348"/>
+    </linearGradient>
+    <linearGradient id="lake" x2=".05" y2="1">
+      <stop stop-color="#74c1bb"/><stop offset=".33" stop-color="#4199a4"/>
+      <stop offset="1" stop-color="#196c82"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Windblown bands of cloud -->
+  <g fill="#fffde9" fill-opacity=".27">
+    <path d="M0 608l180 -8 68 3 90 -5 210 11 -284 -3 -131 4zM505 598l182 -9 72 1 -47 3 112 2 -122 5z"/>
+    <path d="M823 630l202 -10 43 3 69 -5 68 2 -127 5 -42 5zM1044 641l124 -6 46 2 -53 4z"/>
+    <path d="M1116 570l110 -4 29 1 52 -5 92 1 -77 3 -27 4zM1280 582l61 -4 75 1 -44 2z"/>
+    <path d="M1785 521l87 -7 132 -1 -56 5 -72 4zM1972 504l107 -5 36 2 85 -4v8l-154 -2z"/>
+  </g>
+  <!-- The cone, with a flat broken crater rim and long radial gullies. -->
+  <path fill="url(#volcano)" d="M0 765V692l144 -18 150 12 98 -12 94 2 120 -12 153 16 91 -7 107 7 90 9 66 -1
+    C1260 681 1377 633 1444 603L1519 566 1556 544 1597 516 1616 502 1622 499
+    1629 501 1640 494 1652 495 1661 492 1678 495 1689 489 1700 492 1712 491 1720 496
+    1730 495 1760 517 1797 541 1851 572 1920 606C2021 649 2104 666 2200 676V791H0Z"/>
+  <path fill="#123d62" opacity=".55" d="M1689 490l37 51 77 70 -44 -27 65 61 167 75 209 4v-48l-119 -21 -128 -36 -105 -49 -88 -53 -30 -22 -35 1z"/>
+  <path fill="#6197a1" opacity=".48" d="M1091 690l168 -21 141 -46 138 -69 96 -56 -114 97 -107 59 98 -41 -102 58 -94 37 -32 -4z"/>
+  <path fill="#063958" opacity=".4" d="M1408 680l178 -115 -50 43 36 -16 -27 17 57 -30 -97 75 -70 5zM1556 664l81 -91 -17 37 24 -15 -38 51zM1670 550l-3 81 -14 27 4 -49zM1739 577l36 62 -23 -24 4 22 -35 -54z"/>
+  <g fill="#93c2c7" opacity=".34">
+    <path d="M1457 670l125 -94 -72 65zM1523 657l69 -64 -33 38zM1591 637l32 -51 -20 42zM1650 621l7 -36 -1 34zM1732 612l-18 -55 12 23z"/>
+    <path d="M1830 630l-71 -67 34 23zM1967 652l-154 -79 50 33zM1815 640l-45 -33 18 21zM1556 600l-214 92 93 -31z"/>
+  </g>
+
+  <path fill="url(#snow)" d="M1204 677Q1373 641 1519 566L1556 544 1597 516 1616 502 1622 499
+    1629 501 1640 494 1652 495 1661 492 1678 495 1689 489 1700 492 1712 491 1720 496 1730 495
+    1760 517 1797 541 1851 572 1920 606 1990 634 1919 614 1862 589 1901 612 1837 581
+    1798 557 1836 590 1809 572 1827 590 1782 562 1760 547 1771 566 1740 540
+    1773 581 1736 552 1757 583 1715 541 1725 568 1708 548 1715 574 1698 544
+    1702 563 1688 544 1684 565 1673 554 1665 588 1657 561 1648 581 1645 563
+    1631 585 1633 566 1618 589 1597 606 1616 575 1580 609 1591 586 1571 602
+    1557 608 1580 579 1549 598 1510 618 1550 586 1501 612 1473 619 1516 594
+    1454 618 1408 635 1456 612 1353 651 1373 639Z"/>
+  <path fill="#78a4b7" d="M1689 489l11 3 12 -1 8 5 10 -1 64 45 112 60 -102 -47 -42 -24 20 24 -56 -37 37 35 -30 -19 13 19 -33 -32 -7 -13 -1 13z"/>
+  <path fill="#92b8c4" d="M1690 496l13 48 15 24 -12 -36 20 22 -17 -31 1 14zM1678 499l-6 26 7 26 3 -34 8 8zM1654 505l-13 23 -27 26 35 -27 -5 17 13 -29zM1624 504l-41 40 -27 18 34 -17zM1562 547l-36 32 -59 28 50 -20z"/>
+  <path fill="#397795" d="M1418 642l95 -50 26 -10 -24 6zM1514 619l97 -68 -24 22 -37 27zM1569 610l66 -65 -20 31zM1600 614l42 -63 -8 23zM1648 590l16 -62 -13 34zM1684 575l1 -45 7 20zM1798 603l-66 -68 25 37zM1939 621l-109 -57 64 44z"/>
+  <path fill="#fffae3" d="M1389 646l-95 26 45 -16zM1468 621l-94 38 40 -20zM1540 600l-56 35 28 -14zM1522 634l54 -34 -25 20zM1582 620l27 -24 -17 18zM1624 606l12 -23 -11 13zM1826 595l32 21 -26 -12z"/>
+  <!-- Mist and foothills -->
+  <path fill="url(#haze)" d="M0 624l53 -6 64 18 58 4 125 31 38 -2 87 23 65 3 31 10 44 1 135 26
+    96 -12 34 2 103 -14 42 5 34 -3 61 13 48 -4 40 7 87 -18 100 1 75 -20 83 -8
+    32 -10 38 2 61 -9 62 2 144 -25 60 -4 133 -26 83 6 86 -16 69 -4 41 -5V835H0Z"/>
+  <path fill="#e7fcda" opacity=".35" d="M807 731l432 -18 57 1 -124 8zM1142 735l293 -28 -56 9 -208 24zM1370 701l246 -22 -180 23zM1566 685l259 -26 -103 14z"/>
+  <path fill="url(#ridge)" d="M0 702l63 -15 34 8 18 -3 73 8 58 -14 74 12 115 9 98 32 116 -2 81 17
+    93 -21 127 -2 145 14 84 -7 71 13 61 -5 113 13 65 -10 65 2 85 -18 49 1 86 -37
+    45 1 93 -13 74 -21 81 -12 41 3 55 -11 82 12 62 -5 103 16V852H0Z"/>
+  <path fill="#b4dfd1" opacity=".5" d="M1207 759l111 -6 90 1 -92 7zM1394 768l98 -16 91 -3 -29 6zM1543 741l184 -24 -101 19zM469 755l200 -6 50 6z"/>
+  <path fill="#12546a" d="M0 733l87 -20 52 7 78 -3 48 12 34 1 112 28 147 24 141 -1 83 -12 96 -32 67 15 16 -2 63 12 23 8 23 1 74 17 75 3 79 19 144 20H0Z"/>
+  <path fill="#083c4c" d="M0 751l112 -4 145 17 93 30 197 13 226 -16 104 -28 50 6 30 9 44 1 57 20 81 11 106 15H0Z"/>
+  <path fill="url(#shore)" d="M1344 823l134 -18 38 -11 42 -4 42 -13 30 -3 47 -16 22 1 60 -20 22 -1 73 -29 74 -10 60 -15 55 7 21 -10 62 -16 34 5 40 -16v175Z"/>
+  <path fill="#073a45" d="M1504 831l106 -29 97 -9 63 -27 70 -8 36 -4 61 -17 71 -5 111 -37 81 -3v140Z"/>
+  <!-- Water. The sun glint is a separate layer. -->
+  <path fill="url(#lake)" d="M0 820h2200v180H0Z"/>
+  <path fill="#124256" opacity=".6" d="M2200 820h-784l291 9 -174 3 358 10 -198 6 226 10 -101 9 193 4 -73 7 262 19zM0 820h1171l-141 8 46 9 -203 5 98 5 -119 8 57 8 -140 12L0 879Z"/>
+  <g fill="#d7f9e2" opacity=".55">
+    <path d="M450 822l1330 -3 -135 5 -487 1 -56 3 -84 -3zM713 835l206 -1 -87 4zM1017 840l296 -3 79 3 -88 3zM1486 831l331 -2 -77 4z"/>
+    <path d="M680 860l170 -5 201 5 -176 2zM1177 859l135 -5 74 4 -62 3zM1510 862l94 -6 172 1 -118 5zM1804 841l165 -3 52 4z"/>
+    <path d="M394 896l546 -6 -211 5zM994 880l226 -4 -113 6zM1296 905l386 -8 -199 7zM1675 891l153 -4 42 3zM1941 877l174 2 -50 4z"/>
+    <path d="M837 958l379 -9 -109 7zM1159 932l201 -3 96 2 -88 3zM1479 965l213 -6 77 1 -141 6zM1666 925l351 -6 -91 6zM1828 974l224 -4 89 3z"/>
+  </g>
+  <g fill="#074057" opacity=".35">
+    <path d="M226 878l289 -6 124 4zM591 933l318 -10 86 5zM821 901l211 -7 137 5 -102 3zM1111 895l253 -7 -31 5zM1279 868l329 -2 -87 5zM1478 883l239 -4 -51 6zM1723 904l398 -3 -122 7z"/>
+    <path d="M1040 971l335 -6 -68 6zM1383 938l210 -6 179 4 -107 5zM1684 996l366 -8 -103 7zM1900 952l300 -10v8z"/>
+  </g>
+
+</g>
+<g id="FujiSun">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe791" stop-opacity=".58"/>
+      <stop offset=".36" stop-color="#ffcf70" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disk" x2="0" y2="1">
+      <stop stop-color="#ffe18b"/><stop offset="1" stop-color="#fffbc7"/>
+    </linearGradient>
+  </defs>
+  <circle cx="150" cy="150" r="150" fill="url(#glow)"/>
+  <circle cx="150" cy="150" r="49" fill="url(#disk)"/>
+
+</g>
+<g id="FujiStars">
+  <g fill="#e3faff">
+    <path d="M371 66l3 9 8 3 -8 2 -3 9 -2 -9 -9 -2 9 -3zM754 322l3 10 10 3 -10 3 -3 9 -3 -9 -10 -3 10 -3zM228 592l2 6 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2z"/>
+    <path d="M63 207h5v5h-5zM301 167h4v4h-4zM429 115h4v4h-4zM484 37h3v3h-3zM541 219h4v4h-4zM602 129h5v5h-5zM643 183h3v3h-3zM694 273h6v6h-6zM707 373h4v4h-4zM821 259h5v5h-5zM917 318h4v4h-4zM945 426h5v5h-5zM637 409h4v4h-4zM749 435h3v3h-3zM575 508h6v6h-6zM539 550h4v4h-4zM436 498h3v3h-3zM315 567h5v5h-5zM335 634h3v3h-3zM121 549h5v5h-5zM48 588h3v3h-3z"/>
+  </g>
+
+</g>
+<g id="FujiPine">
+  <path fill="#072536" d="M0 236l53 21 17 18 28 9 31 26 19 4 18 25 75 14 44 30 35 15 80 52H0Z"/>
+  <path fill="#103e49" d="M0 263l54 23 46 24 -39 -8 36 24 62 20 20 24 67 12 -49 6 19 14 -40 -11 -71 -37 -42 -10 -63 -6zM46 372l59 7 96 71H79l-29 -27 47 14zM245 382l36 14 81 54 -42 -7z"/>
+  <path fill="#061e29" d="M0 337l26 -5 19 3 27 -7 21 12 45 21 -39 -5 7 12 -32 4 58 42 -70 -31 6 12 -45 -11 63 45 -86 -34zM0 450v-38l46 8 25 20z"/>
+  <!-- Windswept trunks and branches -->
+  <g fill="#041e2a">
+    <path d="M0 273C55 272 51 238 57 210Q59 189 78 170L108 139Q119 128 105 112L79 82 67 36 76 26Q76 69 103 88C142 119 146 131 105 170L90 189Q75 211 83 237L69 281 101 313 48 290 16 288Z"/>
+    <path d="M58 242Q81 203 140 196L208 181Q230 173 255 153L237 177Q218 201 170 209C139 214 82 231 73 255ZM123 128Q130 91 192 75L206 49 204 79 233 72 216 84C185 93 152 94 136 138Z"/>
+    <path d="M56 199Q42 158 0 138V124Q52 134 72 179ZM103 108Q65 89 5 104L21 91 78 85ZM68 77L60 46 23 34 50 37 39 21 67 39ZM146 211L164 170 142 131 169 155 172 139 181 173 162 209ZM194 187Q244 176 279 211L259 187 292 184 260 179 222 181ZM146 103L146 67 122 46 151 59 162 49 155 96Z"/>
+  </g>
+  <path fill="#326163" d="M61 221Q64 195 96 166L119 141 97 175 74 203 66 239 68 259 53 277ZM91 88l25 21 5 17 -7 -12zM90 224l34 -19 41 -5 -35 8z"/>
+  <g fill="#041e29">
+    <path d="M5 49l12 -9 -10 1 14 -9 -4 -5 14 -3 -2 -5 10 1 3 -7 7 3 2 -9 9 5 5 -6 5 4 11 -10 2 9 10 -3 4 6 9 -3 3 6 12 -1 -5 4 17 1 -4 6 14 7 -16 1 11 4 -20 3 6 6 -29 -3 -9 4 -16 -5 -14 7 -17 -4 -12 8 -2 -5z"/>
+    <path d="M0 76l14 -7 -2 6 14 -11 5 4 11 -6 6 9 9 -3 3 7 13 -2 -4 5 14 8 -13 4 -11 -4 -16 6 -17 -3 -8 10 -18 3zM0 128l7 -11 5 2 9 -7 8 6 11 -5 4 6 10 -2 6 10 14 -3 -5 8 13 8 -9 3 -17 -2 -12 9 -12 -6 -13 3 -19 -5z"/>
+    <path d="M103 66l13 -12 -7 -4 14 -4 6 -10 7 3 6 -9 11 7 14 -5 4 8 21 6 -5 6 16 5 -17 4 4 5 -26 -1 -17 5 -10 -4 -15 3z"/>
+    <path d="M155 93l14 -12 -7 -5 17 -7 2 -8 9 1 15 -11 6 5 6 -9 12 8 7 -3 1 9 12 -4 3 9 12 2 -6 5 10 2 -9 4 21 6 -23 3 -25 -5 9 6 -26 -1 -15 4 -12 -2 -10 6z"/>
+    <path d="M121 149l8 -7 -5 -4 12 -8 -1 -8 15 2 6 -10 6 6 10 -4 4 4 9 -10 6 9 15 -1 -6 6 18 -1 -1 8 13 6 -18 3 -16 -3 13 8 -36 -3 -6 8 -14 -6 -10 7 -5 -4z"/>
+    <path d="M205 165l15 -9 -5 -5 19 -7 -7 -6 19 -1 -2 -6 14 3 4 -10 9 6 6 -10 6 10 8 -4 8 8 8 -2 -1 7 7 -3 5 10 16 4 -9 5 14 4 -32 4 -16 -6 3 7 -23 -4 -12 10 -8 -7 -17 4 -4 -5z"/>
+    <path d="M245 201l8 -8 7 5 2 -7 12 6 -2 -9 12 5 9 -12 6 7 3 -5 11 7 10 -3 3 8 16 -4 -3 6 12 3 -5 4 15 6 -10 1 11 8 -18 -4 -1 7 -15 -5 -3 3 -15 -9 3 9 -14 -9 -6 6 -17 -8 -5 6 -12 -6 -9 2z"/>
+    <path d="M0 231l3 -19 9 7 3 -21 7 13 9 -9 1 14 14 -4 -3 9 12 11 -10 2 10 8 -18 1 -11 11 -26 -7z"/>
+  </g>
+  <path fill="#326665" d="M37 28l20 -11 13 1 9 -9 3 7 17 -3 5 6 12 -2 3 5 -19 2 -17 -2 -5 5 -7 -3 -20 8 3 -6zM180 74l17 -9 11 -2 8 -8 3 6 11 -2 9 7 -29 -1 -6 7 -6 -3zM243 147l27 -11 9 -7 2 8 14 -2 -7 5 17 4 -33 -3 -6 5z"/>
+
+</g>
+<g id="FujiReflection">
+  <defs>
+    <radialGradient id="light" cx=".5" cy="0" r=".92">
+      <stop stop-color="#fffbc9" stop-opacity=".6"/><stop offset=".55" stop-color="#ffe0a7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M0 0h300v180H0Z" fill="url(#light)"/>
+  <g fill="#fff9bd">
+    <path d="M90 1h110l-30 4 -57 1zM70 11l105 -5 45 4 -60 3zM97 23l31 -7 77 3 -39 4zM57 31l68 -4 82 4 -92 2zM125 38l94 -1 -40 4zM65 49l69 -6 66 4 -54 4zM109 56l62 -1 53 5 -78 1z"/>
+    <path opacity=".9" d="M53 68l91 -4 55 4 -86 2zM89 78l51 -7 84 3 -19 5zM139 84l-104 4 72 2 59 -2zM88 98l83 -6 52 5 -72 3z"/>
+    <path opacity=".65" d="M129 105l93 -1 35 4 -69 4zM54 115l96 -5 61 6 -44 3zM111 131l64 -4 45 6 -95 1zM23 143l78 -5 59 2 -55 5zM111 155l80 -6 72 5 -74 3zM78 168l77 -8 55 7 -111 6z"/>
+  </g>
+
+</g>
+<clipPath id="tile"><rect width="1000" height="1000" rx="182"/></clipPath>
+<linearGradient id="ink" x2="1" y2="1"><stop stop-color="#27292b"/><stop offset="1" stop-color="#121315"/></linearGradient>
+<linearGradient id="high" x1=".2" y1="1" x2=".5" y2="0"><stop stop-color="#21b8bc"/><stop offset="1" stop-color="#59edbf"/></linearGradient>
+<linearGradient id="low" x2="0" y2="1"><stop stop-color="#ffcc49"/><stop offset="1" stop-color="#ff8729"/></linearGradient>
+<g id="refresh" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 -27 A31 31 0 1 0 32 5 M-6 -44 L12 -27 -5 -11"/></g>
+<text id="name" x="80" y="146" font-size="80">Mobal</text>
+<filter id="land0" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 1.0000 0 0 0 0 0 1.0000 0 0 0 0 0 1 0"/></filter>
+<filter id="disk0" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 1.0000 0 0 0 0 0 0.8784 0 0 0 0 0 1 0"/></filter>
+<linearGradient id="sky0" x2="0" y2="1"><stop stop-color="#063456"/><stop offset=".46" stop-color="#086a90"/><stop offset=".714" stop-color="#83ddd1"/></linearGradient>
+<filter id="land1" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 0.8745 0 0 0 0 0 0.7686 0 0 0 0 0 1 0"/></filter>
+<filter id="disk1" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 0.8510 0 0 0 0 0 0.4588 0 0 0 0 0 1 0"/></filter>
+<linearGradient id="sky1" x2="0" y2="1"><stop stop-color="#073147"/><stop offset=".46" stop-color="#195568"/><stop offset=".714" stop-color="#ffce80"/></linearGradient>
+<filter id="land2" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 0.7137 0 0 0 0 0 0.6667 0 0 0 0 0 1 0"/></filter>
+<filter id="disk2" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 0.6392 0 0 0 0 0 0.3294 0 0 0 0 0 1 0"/></filter>
+<linearGradient id="sky2" x2="0" y2="1"><stop stop-color="#0a263c"/><stop offset=".46" stop-color="#194663"/><stop offset=".714" stop-color="#ff774c"/></linearGradient>
+<filter id="land3" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.3412 0 0 0 0 0 0.5804 0 0 0 0 0 0.7569 0 0 0 0 0 1 0"/></filter>
+<filter id="disk3" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.0000 0 0 0 0 0 0.6196 0 0 0 0 0 0.3765 0 0 0 0 0 1 0"/></filter>
+<linearGradient id="sky3" x2="0" y2="1"><stop stop-color="#041124"/><stop offset=".46" stop-color="#0c2d50"/><stop offset=".714" stop-color="#38749b"/></linearGradient>
+</defs>
+<g font-family="-apple-system, Inter, Arial, sans-serif" font-weight="bold" fill="white">
+<g transform="translate(0 0)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#ink)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="875" y="113"/>
+<g transform="translate(105 175) scale(.79)"><use xlink:href="#GaugeTrack"/><path d="M173.317 826.683 A462 462 0 1 1 826.68 826.68" stroke="url(#high)" stroke-width="76" stroke-linecap="round" fill="none"/></g>
+<g text-anchor="middle"><text x="500" y="550" letter-spacing="-6" font-size="174">20 GB</text><text x="500" y="714" font-size="120" fill="#59edbf">100%</text><text x="500" y="912" font-size="72" fill="#cacbcc">10:08</text></g>
+</g></g>
+<g transform="translate(0 1050)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#sky0)"/>
+<use xlink:href="#FujiSun" x="690" y="130" filter="url(#disk0)"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land0)"/>
+<use xlink:href="#FujiReflection" x="310" y="820" opacity=".87" filter="url(#disk0)"/><use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land0)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="668" y="113"/><text x="923" y="143" font-size="72" text-anchor="end">10:08</text>
+<text x="75" y="389" letter-spacing="-5" font-size="181">20 GB</text><text x="80" y="502" font-size="81" fill="#b8fad1">100% left</text>
+</g></g>
+<g transform="translate(1050 0)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#ink)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="875" y="113"/>
+<g transform="translate(105 175) scale(.79)"><use xlink:href="#GaugeTrack"/><path d="M173.317 826.683 A462 462 0 0 1 500.00 38.00" stroke="url(#high)" stroke-width="76" stroke-linecap="round" fill="none"/></g>
+<g text-anchor="middle"><text x="500" y="550" letter-spacing="-6" font-size="174">10 GB</text><text x="500" y="714" font-size="120" fill="#59edbf">50%</text><text x="500" y="912" font-size="72" fill="#cacbcc">10:08</text></g>
+</g></g>
+<g transform="translate(1050 1050)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#sky1)"/>
+<use xlink:href="#FujiSun" x="475" y="355" filter="url(#disk1)"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land1)"/>
+<use xlink:href="#FujiReflection" x="310" y="820" opacity=".87" filter="url(#disk1)"/><use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land1)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="668" y="113"/><text x="923" y="143" font-size="72" text-anchor="end">10:08</text>
+<text x="75" y="389" letter-spacing="-5" font-size="181">10 GB</text><text x="80" y="502" font-size="81" fill="#b8fad1">50% left</text>
+</g></g>
+<g transform="translate(2100 0)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#ink)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="875" y="113"/>
+<g transform="translate(105 175) scale(.79)"><use xlink:href="#GaugeTrack"/><path d="M173.317 826.683 A462 462 0 0 1 44.88 579.43" stroke="url(#low)" stroke-width="76" stroke-linecap="round" fill="none"/></g>
+<g text-anchor="middle"><text x="500" y="550" letter-spacing="-6" font-size="160">2.6 GB</text><text x="500" y="714" font-size="120" fill="#ffc35e">13%</text><text x="500" y="912" font-size="72" fill="#cacbcc">10:08</text></g>
+</g></g>
+<g transform="translate(2100 1050)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#sky2)"/>
+<use xlink:href="#FujiSun" x="140" y="500" filter="url(#disk2)"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land2)"/>
+<use xlink:href="#FujiReflection" x="140" y="820" opacity=".87" filter="url(#disk2)"/><use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land2)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="668" y="113"/><text x="923" y="143" font-size="72" text-anchor="end">10:08</text>
+<text x="75" y="389" letter-spacing="-5" font-size="161">2.6 GB</text><text x="80" y="502" font-size="81" fill="#b8fad1">13% left</text>
+</g></g>
+<g transform="translate(3150 0)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#ink)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="875" y="113"/>
+<g transform="translate(105 175) scale(.79)"><use xlink:href="#GaugeTrack"/></g>
+<g text-anchor="middle"><text x="500" y="550" letter-spacing="-6" font-size="174">0 GB</text><text x="500" y="714" font-size="120" fill="#ffc35e">0%</text><text x="500" y="912" font-size="72" fill="#cacbcc">10:08</text></g>
+</g></g>
+<g transform="translate(3150 1050)"><g clip-path="url(#tile)">
+<rect width="1000" height="1000" fill="url(#sky3)"/>
+<use xlink:href="#FujiStars"/><use xlink:href="#FujiTerrain" x="-900" filter="url(#land3)"/>
+<use xlink:href="#FujiPine" transform="translate(-16 638) scale(.805)" filter="url(#land3)"/>
+<use xlink:href="#name"/><use xlink:href="#refresh" x="668" y="113"/><text x="923" y="143" font-size="72" text-anchor="end">10:08</text>
+<text x="75" y="389" letter-spacing="-5" font-size="181">0 GB</text><text x="80" y="502" font-size="81" fill="#b8fad1">0% left</text>
+</g></g>
+</g>
+</svg>
