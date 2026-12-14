@@ -96,3 +96,32 @@ private let ready = """
     }
     #expect(requests == 3)
 }
+
+@Test func keepsVerificationURLIntact() throws {
+    let address = "https://myaccount.mobal.com/verify?sample=a%2Bb%2Fc%3D&choice=1#demo"
+    let link = try #require(EmailVerification.destination(for: " \n" + address + "\r\n"))
+    #expect(link.absoluteString == address)
+    #expect(EmailVerification.destination(for: "https://myaccount.mobal.com/?check=demo") != nil)
+}
+
+@Test func rejectsForeignAndAmbiguousVerificationLinks() {
+    for input in [
+        "", "a message", "https://myaccount.mobal.com/",
+        "http://myaccount.mobal.com/verify", "https://myaccount.mobal.com.invalid/verify",
+        "https://myaccount.mobal.com@invalid.example/verify",
+        "https://foo:bar@myaccount.mobal.com/verify",
+        "https://myaccount.mobal.com:444/verify",
+        "https://myaccount.mobal.com/verify\nhttps://example.invalid",
+        "https://myaccount.mobal.com/verify extra", "file:///verify", "javascript:alert(1)"
+    ] {
+        #expect(EmailVerification.destination(for: input) == nil)
+    }
+}
+
+@Test func verificationChallengeRequiresSignIn() {
+    let screen = "<main><h2>Two Factor Authentication<br>Required</h2></main>"
+    #expect(EmailVerification.isChallenge("TWO-FACTOR  AUTHENTICATION\n REQUIRED"))
+    #expect(EmailVerification.isChallenge("Please check your email for a verification link."))
+    #expect(!EmailVerification.isChallenge("Two factor authentication successful"))
+    #expect(throws: PortalError.signIn) { try Portal.parse(screen) }
+}

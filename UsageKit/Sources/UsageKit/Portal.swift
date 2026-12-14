@@ -7,7 +7,8 @@ public enum Portal {
         do {
             let document = try SwiftSoup.parse(html)
             guard let card = try document.select("#data-usage-section").first() else {
-                if try document.select("input[type=password], #login-form").first() != nil {
+                if try document.select("input[type=password], #login-form").first() != nil
+                    || EmailVerification.isChallenge(document.text()) {
                     throw PortalError.signIn
                 }
                 throw PortalError.unexpectedPage

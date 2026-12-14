@@ -46,3 +46,8 @@
 "Open the app" = "App öffnen";
 "Sign in again" = "Neu anmelden";
 "Your remaining high-speed data and the time Mobal last checked it." = "Dein restliches Datenvolumen und der Zeitpunkt der letzten Abfrage bei Mobal.";
+"Keep this window open. Complete verification here so Mobal recognizes the same browser." = "Lass dieses Fenster offen. Bestätige die Anmeldung hier, damit Mobal denselben Browser erkennt.";
+"Verification email?" = "Bestätigungsmail erhalten?";
+"In Mail, press and hold the link, choose Copy Link, then paste it here." = "Halte den Link in der Mail gedrückt, wähle „Link kopieren“ und füge ihn hier ein.";
+"Copy the direct HTTPS link to myaccount.mobal.com from your latest verification email." = "Kopiere den direkten HTTPS-Link zu myaccount.mobal.com aus der neuesten Bestätigungsmail.";
+"Open the copied Mobal verification link in this sign-in window." = "Den kopierten Bestätigungslink von Mobal in diesem Anmeldefenster öffnen.";
