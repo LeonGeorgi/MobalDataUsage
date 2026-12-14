@@ -1,0 +1,31 @@
+name: iOS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test the parser and refresh logic
+        run: swift test --package-path UsageKit
+      - name: Build the app and embedded widget
+        if: hashFiles('MobalDataUsage.xcodeproj/project.pbxproj') != ''
+        run: |
+          xcodebuild -project MobalDataUsage.xcodeproj -scheme MobalDataUsage \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build
