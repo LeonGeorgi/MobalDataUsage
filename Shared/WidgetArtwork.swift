@@ -38,7 +38,7 @@ private struct FujiScene: View {
         GeometryReader { proxy in
             let w = proxy.size.width
             let h = proxy.size.height
-            let x = w * CGFloat(light.sunX)
+            let sunX = w * CGFloat(light.sunX)
             let sunlight = Color(rgb: light.sunlight)
             let landscape = Color(rgb: light.landscape)
             ZStack(alignment: .topLeading) {
@@ -53,7 +53,7 @@ private struct FujiScene: View {
                     .frame(width: h * 0.30, height: h * 0.30)
                     .colorMultiply(sunlight)
                     .opacity(light.sunVisibility)
-                    .position(x: x, y: h * CGFloat(light.sunY))
+                    .position(x: sunX, y: h * CGFloat(light.sunY))
 
                 // The small tile shows columns 900...1900 of the 2200-unit panorama.
                 // Drawing the ridges after the sun lets the disk set behind the mountain.
@@ -65,7 +65,7 @@ private struct FujiScene: View {
                     .frame(width: h * 0.30, height: h * 0.18)
                     .colorMultiply(sunlight)
                     .opacity(0.87 * light.sunVisibility)
-                    .position(x: min(x, w * (wide ? 0.61 : 0.46)), y: h * 0.91)
+                    .position(x: sunX, y: h * 0.91)
                 Image("FujiPine").renderingMode(.original).resizable()
                     .frame(width: h * 0.322, height: h * 0.362)
                     .colorMultiply(landscape)
